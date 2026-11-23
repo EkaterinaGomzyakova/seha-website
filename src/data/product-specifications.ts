@@ -57,8 +57,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       )
     ),
     field(
-      'Вода или стартовый раствор для раскрытия',
-      'Water or starter solution for hydration',
+      'Вода / стартовый раствор для раскрытия',
+      'Water / starter solution for hydration',
       text(
         'Около 10–15 л на мешок, в зависимости от конфигурации',
         'Approximately 10–15 L per bag, depending on configuration'
@@ -131,7 +131,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Минеральные примеси',
       'Mineral impurities',
-      text('< 0,5% или < 1% — по исполнению', '< 0.5% or < 1%, depending on grade')
+      text('< 0,5% / < 1% — по исполнению', '< 0.5% / < 1%, depending on grade')
     ),
     field('Пылевая фракция < 0,5 мм', 'Dust fraction < 0.5 mm', text('< 5%', '< 5%')),
     field(
@@ -238,7 +238,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Минеральные примеси',
       'Mineral impurities',
-      text('< 0,5% или < 1% — по исполнению', '< 0.5% or < 1%, depending on grade')
+      text('< 0,5% / < 1% — по исполнению', '< 0.5% / < 1%, depending on grade')
     ),
     field('Пылевая фракция < 0,5 мм', 'Dust fraction < 0.5 mm', text('< 5%', '< 5%')),
     field(
@@ -329,16 +329,13 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Минеральные примеси',
       'Mineral impurities',
-      text(
-        '< 2% или < 3% от сухой массы — по марке',
-        '< 2% or < 3% of dry weight, depending on grade'
-      )
+      text('< 2% / < 3% от сухой массы — по марке', '< 2% / < 3% of dry weight, depending on grade')
     ),
     field('Пылевая фракция < 0,5 мм', 'Dust fraction < 0.5 mm', text('< 5%', '< 5%')),
     field(
       'Короткое волокно',
       'Short fibre content',
-      text('< 5% или < 10% — по марке', '< 5% or < 10%, depending on grade')
+      text('< 5% / < 10% — по марке', '< 5% / < 10%, depending on grade')
     ),
     field(
       'Размеры брикета 650 г',
@@ -389,8 +386,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Формат поставки',
       'Supply form',
       text(
-        'Россыпью, в прессованных блоках или в упаковке по заказу',
-        'Loose chips, compressed blocks or custom packaging'
+        'Россыпью / в прессованных блоках / в упаковке по заказу',
+        'Loose chips / compressed blocks / custom packaging'
       )
     )
   ],
@@ -446,8 +443,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Отдельные брикеты, коробки или паллеты для экспорта',
-        'Individual bricks, cartons or palletised export packaging'
+        'Отдельные брикеты / коробки / паллеты для экспорта',
+        'Individual bricks / cartons / palletised export packaging'
       )
     )
   ],
@@ -512,16 +509,16 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Обработка',
       'Processing',
       text(
-        'Промывка или промывка с буферизацией — по спецификации',
-        'Washed or washed and buffered, according to specification'
+        'Промывка / промывка с буферизацией — по спецификации',
+        'Washed / washed and buffered, according to specification'
       )
     ),
     field(
       'Упаковка',
       'Packaging',
       text(
-        'Коробки, паллеты или экспортная упаковка по заказу',
-        'Cartons, palletised shipments or custom export packaging'
+        'Коробки / паллеты / экспортная упаковка по заказу',
+        'Cartons / palletised shipments / custom export packaging'
       )
     ),
     field('Минеральные примеси', 'Mineral impurities'),
@@ -603,10 +600,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Упаковка',
       'Packaging',
-      text(
-        'Оптовые коробки или упаковка по требованиям заказчика',
-        'Bulk cartons or custom packaging'
-      )
+      text('Оптовые коробки / упаковка по требованиям заказчика', 'Bulk cartons / custom packaging')
     ),
     field(
       'Формат',
@@ -671,10 +665,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Упаковка',
       'Packaging',
-      text(
-        'Оптовые коробки или упаковка по требованиям заказчика',
-        'Bulk cartons or custom packaging'
-      )
+      text('Оптовые коробки / упаковка по требованиям заказчика', 'Bulk cartons / custom packaging')
     ),
     field('Степень прессования', 'Compression ratio', text('уточнить', 'to be confirmed')),
     field(
@@ -748,8 +739,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Прессованные блоки, мешки или упаковка по заказу',
-        'Compressed blocks, bags, bulk or custom packaging'
+        'Прессованные блоки / мешки / упаковка по заказу',
+        'Compressed blocks / bags / bulk / custom packaging'
       )
     ),
     field('Удобрения', 'Added fertiliser', text('Не добавляются', 'None added'))
@@ -768,8 +759,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Комплектация',
       'Supply contents',
       text(
-        'Кокосовый вкладыш; пластиковая или пенопластовая кассета не входит',
-        'Coir insert; plastic or foam tray not included'
+        'Кокосовый вкладыш; пластиковая / пенопластовая кассета не входит',
+        'Coir insert; plastic / foam tray not included'
       )
     ),
     field('Совместимая модель кассеты', 'Compatible tray model'),
@@ -785,8 +776,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Форма ячеек',
       'Cell shape',
       text(
-        'Квадратные или круглые формованные ячейки, под модель кассеты',
-        'Square or round moulded cell forms, matched to tray model'
+        'Квадратные / круглые формованные ячейки, под модель кассеты',
+        'Square / round moulded cell forms, matched to tray model'
       )
     ),
     field(
@@ -820,8 +811,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Увлажнение перед посевом',
       'Hydration before sowing',
       text(
-        'Капельный полив или подтопление, с последующим дренированием',
-        'Drip irrigation or subirrigation, followed by drainage'
+        'Капельный полив / подтопление, с последующим дренированием',
+        'Drip irrigation / subirrigation, followed by drainage'
       )
     ),
     field(
@@ -846,14 +837,14 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Формат тюка',
       'Bale type',
       text(
-        'Прессованный или непрессованный — в зависимости от наличия',
-        'Compressed or non-compressed, subject to availability'
+        'Прессованный / непрессованный — в зависимости от наличия',
+        'Compressed / non-compressed, subject to availability'
       )
     ),
     field(
       'Упаковка',
       'Packaging',
-      text('Тюк, закреплённый лентами или обёрткой', 'Bale secured with straps or wrapping')
+      text('Тюк, закреплённый лентами / обёрткой', 'Bale secured with straps / wrapping')
     ),
     field(
       'Условия хранения',
@@ -929,8 +920,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Рулоны или круглые маты, упакованные для перевозки',
-        'Rolls or round mats packed for transport'
+        'Рулоны / круглые маты, упакованные для перевозки',
+        'Rolls / round mats packed for transport'
       )
     )
   ],
@@ -1199,15 +1190,15 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Текстура',
       'Texture',
-      text('Сыпучие гранулы или порошок', 'Free-flowing granules or powder')
+      text('Сыпучие гранулы / порошок', 'Free-flowing granules / powder')
     ),
     field('Добавки', 'Additives', text('Отсутствуют', 'None')),
     field(
       'Упаковка',
       'Packaging',
       text(
-        'Дой-пак или прозрачная банка с винтовой крышкой; упаковка по заказу',
-        'Stand-up pouch or clear jar with screw cap; packaging to order'
+        'Дой-пак / прозрачная банка с винтовой крышкой; упаковка по заказу',
+        'Stand-up pouch / clear jar with screw cap; packaging to order'
       )
     ),
     field('Форма', 'Form', text('Гранулы / порошок', 'Granules / powder')),
@@ -1275,8 +1266,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Дой-пак или прозрачная банка с винтовой крышкой; упаковка по заказу',
-        'Stand-up pouch or clear jar with screw cap; packaging to order'
+        'Дой-пак / прозрачная банка с винтовой крышкой; упаковка по заказу',
+        'Stand-up pouch / clear jar with screw cap; packaging to order'
       )
     ),
     field('Добавки', 'Additives', text('Отсутствуют', 'None')),
@@ -1347,8 +1338,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Асептическая картонная упаковка или жестяная банка; по заказу',
-        'Aseptic carton or metal can; packaging to order'
+        'Асептическая картонная упаковка / жестяная банка; по заказу',
+        'Aseptic carton / metal can; packaging to order'
       )
     ),
     field('Цвет', 'Colour', text('От белого до кремово-белого', 'White to creamy white')),
@@ -1425,7 +1416,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Подготовка плода',
       'Husk preparation',
-      text('Цельные зелёные или очищенные Diamond-cut', 'Whole green or diamond-cut / trimmed')
+      text('Цельные зелёные / очищенные Diamond-cut', 'Whole green / diamond-cut / trimmed')
     ),
     field('Органический статус', 'Organic status', text('Органический', 'Organic')),
     field(
@@ -1456,16 +1447,16 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Калибровка',
       'Size grading',
       text(
-        'Мелкие, средние, крупные или по согласованной массе и диаметру',
-        'Small, medium, large or by agreed weight and diameter'
+        'Мелкие / средние / крупные / по согласованной массе и диаметру',
+        'Small / medium / large / by agreed weight and diameter'
       )
     ),
     field(
       'Упаковка',
       'Packaging',
       text(
-        'Экспортные коробки, сетчатые мешки или другая согласованная тара',
-        'Export cartons, mesh bags or other agreed packaging'
+        'Экспортные коробки / сетчатые мешки / другая согласованная тара',
+        'Export cartons / mesh bags / other agreed packaging'
       )
     ),
     field('Масса цельного плода', 'Whole fruit weight', text('1,8–2,5 кг', '1.8–2.5 kg')),
@@ -1551,8 +1542,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Экспортные коробки, сетчатые мешки или другая согласованная тара',
-        'Export cartons, mesh bags or other agreed packaging'
+        'Экспортные коробки / сетчатые мешки / другая согласованная тара',
+        'Export cartons / mesh bags / other agreed packaging'
       )
     )
   ],
@@ -1604,7 +1595,7 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Связующее',
       'Binder',
-      text('Крахмальное или другое согласованное связующее', 'Starch-based or other agreed binder')
+      text('Крахмальное / другое согласованное связующее', 'Starch-based / other agreed binder')
     ),
     field('Условия хранения', 'Storage conditions', text('В сухом месте', 'Keep dry')),
     field('Цвет', 'Colour', text('От чёрного до тёмно-серого', 'Black to dark grey')),
@@ -1612,8 +1603,8 @@ const productSpecifications: Record<string, readonly Specification[]> = {
       'Упаковка',
       'Packaging',
       text(
-        'Внутренний пакет в коробке или экспортный мешок',
-        'Inner polybag with carton or export sack'
+        'Внутренний пакет в коробке / экспортный мешок',
+        'Inner polybag with carton / export sack'
       )
     )
   ],
@@ -1655,15 +1646,12 @@ const productSpecifications: Record<string, readonly Specification[]> = {
     field(
       'Активация',
       'Activation process',
-      text(
-        'Паровая или другая согласованная обработка',
-        'Steam or other specified activation process'
-      )
+      text('Паровая / другая согласованная обработка', 'Steam / other specified activation process')
     ),
     field(
       'Внешний вид',
       'Appearance',
-      text('Чёрные пористые гранулы или порошок', 'Black porous granules or powder')
+      text('Чёрные пористые гранулы / порошок', 'Black porous granules / powder')
     ),
     field('Упаковка', 'Packaging', text('Мешки 25 кг', '25 kg bags'))
   ]
@@ -1694,7 +1682,7 @@ const substrateOrder = [
   'Hydrated yield of compressed coco pith',
   'Hydration time',
   'Hydration before sowing',
-  'Water or starter solution for hydration',
+  'Water / starter solution for hydration',
   'Hydration water temperature',
   'Substrate composition',
   'Composition',
@@ -1804,7 +1792,7 @@ export function allSpecificationsFor(product: ProductItem): Specification[] {
 const detailedSubstrateFields = new Set([
   'Example blueberry bag volumes',
   'Hydrated yield of compressed coco pith',
-  'Water or starter solution for hydration',
+  'Water / starter solution for hydration',
   'Hydration water temperature',
   'Water retained after free drainage',
   'Weight after watering and drainage',
@@ -1831,7 +1819,7 @@ export function specificationsFor(product: ProductItem): Specification[] {
         };
       if (row.label.en === 'Particle size')
         return { ...row, value: text('Под культуру, по заказу', 'Customised for the crop') };
-      if (row.label.en === 'Mineral impurities' && row.value.ru.includes('или'))
+      if (row.label.en === 'Mineral impurities' && /или| \/ /.test(row.value.ru))
         return { ...row, value: text('По спецификации заказа', 'To the order specification') };
       return row;
     });
