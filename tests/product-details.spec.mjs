@@ -23,6 +23,44 @@ test('catalogue photos and descriptions open the corresponding product', async (
   }
 });
 
+test('product answers animate reversibly with the icon on the right', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/ru/products/veymur/veymur-mct-oil/');
+  await page.locator('.cookie-close').click();
+  const question = page.locator('.product-detail__question').first();
+  const summary = question.locator('summary');
+  const icon = question.locator('.product-detail__question-icons');
+  const heading = await summary.locator('h3').boundingBox();
+  const iconBounds = await icon.boundingBox();
+  expect(iconBounds.x).toBeGreaterThan(heading.x + heading.width);
+  await summary.click();
+  await expect(summary).toHaveAttribute('aria-expanded', 'true');
+  await expect
+    .poll(() => icon.evaluate((el) => getComputedStyle(el).transform))
+    .toBe('matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)');
+  // Closing must retain the content long enough to animate it, and a fresh
+  // activation must reverse it rather than being ignored until it finishes.
+  await summary.click();
+  await expect(summary).toHaveAttribute('aria-expanded', 'false');
+  await summary.click();
+  await expect(summary).toHaveAttribute('aria-expanded', 'true');
+  await expect(question).toHaveAttribute('open', '');
+  await expect
+    .poll(() =>
+      question.locator('.product-detail__answer').evaluate((el) => el.getAnimations().length)
+    )
+    .toBe(0);
+  await summary.click();
+  await expect(question).not.toHaveAttribute('open');
+  await expect.poll(() => icon.evaluate((el) => getComputedStyle(el).transform)).toBe('none');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await summary.press('Enter');
+  await expect(question).toHaveAttribute('open', '');
+  expect(
+    await question.locator('.product-detail__answer').evaluate((el) => el.getAnimations().length)
+  ).toBe(0);
+});
+
 test('product questions expand with keyboard and keep one answer open', async ({ page }) => {
   for (const product of [
     'substrates/grow-bag',
